@@ -57,6 +57,10 @@ plugins:
           - contributing.md: Building, testing, and contributing
           - roadmap.md: Planned features for v2 and v3
 
+extra_javascript:
+  - path: javascripts/stat.js
+    type: module
+
 markdown_extensions:
   - admonition
   - pymdownx.details
